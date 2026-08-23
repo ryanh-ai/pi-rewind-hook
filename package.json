@@ -1,10 +1,7 @@
 {
   "name": "pi-rewind-hook",
-  "version": "1.7.3",
+  "version": "1.8.5",
   "description": "Rewind extension for Pi agent - automatic git checkpoints with file/conversation restore",
-  "bin": {
-    "pi-rewind-hook": "./install.js"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/nicobailon/pi-rewind-hook"
@@ -24,5 +21,11 @@
     "extensions": [
       "./index.ts"
     ]
+  },
+  "scripts": {
+    "test": "npx --yes tsx --tsconfig tsconfig.test.json --test index.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
   }
 }
